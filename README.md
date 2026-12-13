@@ -37,7 +37,7 @@ The current date is pinned to `2026-08-10` through `APP_NOW` in `server/.env`, s
 ## Problems with the spreadsheet process
 
 1. **Nobody knows how long a vendor has been stuck.** "Last Updated" is typed by hand, so it is often wrong or forgotten, and nothing warns the team when a vendor sits in one stage for weeks.
-2. **There is no history, and edits can collide.** Changing a cell overwrites the previous value. When data looks wrong, there is no way to tell who changed it, when, or from what. With three coordinators editing during the day, one person can silently overwrite another.
+2. **There is no history, and edits can collide with many anonymus users.** Changing a cell overwrites the previous value. When data looks wrong, there is no way to tell who changed it, when, or from what. With three coordinators editing during the day, one person or anonymus user can silently overwrite another.
 3. **Progress and condition are mixed together.** A vendor whose KYC was rejected looks identical to one that is simply waiting for review. The reason lives in a free-text Notes column that nobody can filter or count.
 
 ## How the solution addresses them
