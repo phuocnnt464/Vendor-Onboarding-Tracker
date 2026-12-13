@@ -1,0 +1,20 @@
+{
+  "name": "vendor-onboarding-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Track vendors through the 5-stage onboarding workflow with immutable history and stuck detection.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n server,client -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

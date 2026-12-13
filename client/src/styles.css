@@ -1,0 +1,89 @@
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: #f5f6f8;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 24px;
+  background: #fff;
+  border-bottom: 1px solid #eaecf0;
+  height: 56px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.app-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 16px;
+  color: #101828;
+}
+
+.app-content {
+  padding: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.summary-card {
+  cursor: default;
+}
+
+.summary-card.clickable {
+  cursor: pointer;
+}
+
+.summary-card.selected {
+  border-color: #1f5eff;
+  box-shadow: 0 0 0 2px rgba(31, 94, 255, 0.12);
+}
+
+.vendor-row {
+  cursor: pointer;
+}
+
+.vendor-row:focus-visible {
+  outline: 2px solid #1f5eff;
+  outline-offset: -2px;
+}
+
+.vendor-row-stuck > td {
+  background: #fff1f0 !important;
+}
+
+.vendor-row-stuck > td:first-child {
+  box-shadow: inset 3px 0 0 #d92d20;
+}
+
+.vendor-row-stuck:hover > td {
+  background: #ffe7e5 !important;
+}
+
+.event-note {
+  background: #f5f6f8;
+  border-radius: 6px;
+  padding: 6px 10px;
+  margin: 4px 0 0 !important;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 767px) {
+  .app-content {
+    padding: 12px;
+  }
+  .app-header {
+    padding: 0 12px;
+  }
+}
